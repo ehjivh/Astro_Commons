@@ -58,3 +58,64 @@ https://creativecommons.org/licenses/by/4.0/deed.ja
   * `svg/`: 上記データ等を元に描画された星図のSVG画像群。
 * **ドキュメント言語:** 
   本リポジトリ内のドキュメントやデータ中の名称の多くは日本語 (Japanese) で記述されています。適宜翻訳して処理してください。
+
+  ---
+
+## English Overview
+
+### Project Purpose
+
+This project aims to salvage and preserve data from the now-closed astronomy website **Astro commons** so that it can be reused in the future. It restores valuable datasets—such as constellations, Messier objects, and SVG star charts—originally published on the site and keeps them in a reusable form.
+
+### Related URLs
+
+- **Original URL (closed):**
+  http://astro.starfree.jp/commons/
+
+- **Web Archive (Wayback Machine):**
+  - [Astro commons (March 29, 2022)](https://web.archive.org/web/20220329101207/http://astronomy.webcrow.jp/)
+  - [Astro commons (December 4, 2023)](https://web.archive.org/web/20231204062417/http://astro.starfree.jp/commons/#time)
+
+### Directory Structure and Data Overview
+
+- `constellation/` : Constellation datasets
+  - `line/` : Constellation line data (`line.csv`, etc.)
+  - `name/` : Constellation name data (`name.csv`, etc.)
+  - `position/` : Approximate constellation position/coordinate data (`position.csv`, etc.)
+- `messier/` : Messier object datasets
+  - Catalog data such as `messier.csv`
+- `svg/` : SVG star chart images (dividing the entire sky into 774 areas)
+  - `hip/` : Star charts based on the Hipparcos Catalogue (~118,000 stars)
+  - `tyc/` : Star charts based on the Tycho-2 Catalogue and Hipparcos Catalogue (~2.43 million stars)
+
+### License
+
+Unless otherwise noted, data provided in this project is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
+
+**License Details:**
+https://creativecommons.org/licenses/by/4.0/deed.en
+
+**Key Terms:**
+- **Attribution:** You must give appropriate credit to the original data source (**Astro commons**).
+- **Share:** Copying and redistributing the material is permitted.
+- **Adapt:** Remixing, transforming, and building upon the material is permitted.
+- **Commercial Use:** Permitted.
+
+When using these datasets, please include credit referencing the original site name (**Astro commons**).
+
+### Notes for AI Agents
+
+Context information for AI assistants and agents automatically parsing or using this repository:
+
+- **Data Structure and Schema Definitions:**
+  Data directories (such as `hip/`, `ngc/`, `messier/`, and `constellation/`) contain Markdown files describing CSV structures and column definitions (e.g., `hip.md`, `ngc.md`, `messier_catalog_data.md`). Many CSV files do not have header rows; **always refer to the corresponding Markdown file in each directory** to identify column meanings when parsing or processing data.
+- **Character Encoding:**
+  Text and CSV files are encoded in `UTF-8` by default.
+- **Major Catalogs and Folders:**
+  - `hip/`: Hipparcos Catalogue. Includes star positions, visual magnitudes, proper names, and constellation line definitions.
+  - `ngc/`: New General Catalogue.
+  - `messier/`: Messier Catalogue.
+  - `constellation/`: Metadata including constellation abbreviations, names, regions, and constellation lines.
+  - `svg/`: SVG star chart images rendered from the underlying data.
+- **Document Language:**
+  Much of the documentation and many object/item names in this repository are written in Japanese. Translate and process them as needed.
