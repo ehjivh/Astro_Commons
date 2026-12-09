@@ -1,6 +1,5 @@
 //
 // Name: Seasonal objects tour (autumn)
-// Author: Misato Observatory, Wakayama, Japan
 // License: GPL (General Public License)
 // Description: Selects each object of the autumn list in turn (5 seconds each).
 // Generated from the Interstellar Console object list objects_autumn.txt.

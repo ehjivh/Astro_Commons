@@ -27,4 +27,4 @@ Stellarium（25.4 で確認したスカイカルチャ形式）で使える星�
 ## ライセンス
 
 - スカイカルチャのデータ（`index.json`）: CC BY 4.0（出典は Astro_Commons）
-- スクリプト（`scripts/`）: GPLv3。Copyright (C) 2025-2026 Misato Observatory
+- スクリプト（`scripts/`）: GPLv3
