@@ -19,6 +19,11 @@
   `bound_in_20.txt` を用いた (変換は Explanatory Supplement to the
   Astronomical Almanac の歳差式と SOFA ライブラリによる)。
   https://www.pbarbier.com/constellations/boundaries.html
+- ライセンス: Barbier のサイトの Terms of Use (https://www.pbarbier.com/terms.html、
+  2020-06-20 更新、2026-12-09 確認) により、同サイトのオリジナルコンテンツは
+  CC BY-SA 4.0 である。したがって本境界線データ (`constellation_boundaries.json`)
+  は **CC BY-SA 4.0** で再配布する。星座線データ (CC BY 4.0) とはライセンスが
+  異なるため、利用時はファイル単位で区別すること。
 - 同じ原典に基づく機械可読カタログとして CDS VizieR VI/49
   (Davenhall & Leggett, 1989) がある。
 
