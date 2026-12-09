@@ -25,6 +25,8 @@
 * `svg/` : SVG形式の星図画像データ群 (全天を774エリアに分割)
   * `hip/` : ヒッパルコス星表 (約11.8万個の恒星) に基づく星図
   * `tyc/` : ティコ第2星表＋ヒッパルコス星表 (約243万個の恒星) に基づく星図
+* `mitaka/` : Mitaka (国立天文台) で読み込める星座線JSON (標準・日本式)。本リポジトリのHIP星座線データから生成
+* `stellarium/` : Stellarium用スカイカルチャ (標準・日本式の星座線) とスクリプト群。スクリプト (`scripts/`) のみGPLv3
 
 ## ライセンス
 
@@ -87,6 +89,8 @@ This project aims to salvage and preserve data from the now-closed astronomy web
 - `svg/` : SVG star chart images (dividing the entire sky into 774 areas)
   - `hip/` : Star charts based on the Hipparcos Catalogue (~118,000 stars)
   - `tyc/` : Star charts based on the Tycho-2 Catalogue and Hipparcos Catalogue (~2.43 million stars)
+- `mitaka/` : Constellation line JSON files (standard and Japanese variants) readable by Mitaka (NAOJ), generated from the HIP constellation line data in this repository
+- `stellarium/` : Stellarium sky cultures (standard and Japanese constellation lines) and scripts. The scripts (`scripts/`) are licensed under GPLv3
 
 ### License
 
