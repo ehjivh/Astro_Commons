@@ -1,0 +1,13 @@
+//
+// Name: Seasonal objects tour (etc1)
+// Author: Misato Observatory, Wakayama, Japan
+// License: GPL (General Public License)
+// Description: Selects each object of the etc1 list in turn (5 seconds each).
+// Generated from the Interstellar Console object list objects_etc1.txt.
+//
+var objects = ["Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"];
+var i;
+for (i = 0; i < objects.length; i++) {
+    core.selectObjectByName(objects[i]);
+    core.wait(5);
+}

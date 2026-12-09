@@ -1,0 +1,13 @@
+//
+// Name: Seasonal objects tour (autumn)
+// Author: Misato Observatory, Wakayama, Japan
+// License: GPL (General Public License)
+// Description: Selects each object of the autumn list in turn (5 seconds each).
+// Generated from the Interstellar Console object list objects_autumn.txt.
+//
+var objects = ["M2", "M15", "M30", "M31", "M33", "M34", "M52", "M74", "M77", "M103", "Mel20", "NGC253", "NGC457", "NGC869", "NGC7009", "NGC7293", "NGC7789", "HR219", "HR596", "HR8571", "HR546"];
+var i;
+for (i = 0; i < objects.length; i++) {
+    core.selectObjectByName(objects[i]);
+    core.wait(5);
+}

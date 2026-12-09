@@ -1,0 +1,13 @@
+//
+// Name: Seasonal objects tour (etc2)
+// Author: Misato Observatory, Wakayama, Japan
+// License: GPL (General Public License)
+// Description: Selects each object of the etc2 list in turn (5 seconds each).
+// Generated from the Interstellar Console object list objects_etc2.txt.
+//
+var objects = ["Moon", "Phobos", "Deimos", "Io", "Europa", "Ganymede", "Callisto", "Rhea", "Titan"];
+var i;
+for (i = 0; i < objects.length; i++) {
+    core.selectObjectByName(objects[i]);
+    core.wait(5);
+}

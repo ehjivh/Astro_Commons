@@ -1,0 +1,13 @@
+//
+// Name: Seasonal objects tour (winter)
+// Author: Misato Observatory, Wakayama, Japan
+// License: GPL (General Public License)
+// Description: Selects each object of the winter list in turn (5 seconds each).
+// Generated from the Interstellar Console object list objects_winter.txt.
+//
+var objects = ["M1", "M35", "M36", "M37", "M41", "M42", "M45", "M46", "M47", "M48", "M50", "M78", "M79", "M93", "Mel25", "NGC2362", "NGC2392", "NGC2477", "Sirius", "Castor", "11 Mon"];
+var i;
+for (i = 0; i < objects.length; i++) {
+    core.selectObjectByName(objects[i]);
+    core.wait(5);
+}

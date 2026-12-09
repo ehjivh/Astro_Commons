@@ -1,0 +1,13 @@
+//
+// Name: Seasonal objects tour (spring)
+// Author: Misato Observatory, Wakayama, Japan
+// License: GPL (General Public License)
+// Description: Selects each object of the spring list in turn (5 seconds each).
+// Generated from the Interstellar Console object list objects_spring.txt.
+//
+var objects = ["M3", "M44", "M51", "M53", "M64", "M65", "M66", "M67", "M81", "M82", "M86", "M87", "M97", "M101", "M104", "M106", "Mel111", "NGC2903", "NGC3242", "NGC4565", "HR5054", "HR3475", "HR4057", "HR5506"];
+var i;
+for (i = 0; i < objects.length; i++) {
+    core.selectObjectByName(objects[i]);
+    core.wait(5);
+}
